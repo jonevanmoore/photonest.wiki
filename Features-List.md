@@ -1,5 +1,3 @@
-Photonest is a clone of Instagram.
-
 ## Login/Signup
 * Users can signup, login, and logout
 * Users can demo login to access the site features
