@@ -1,3 +1,3 @@
 # `/`
 * Login/Signup Page
-* Home Page
+* Home/Post Feed Page
